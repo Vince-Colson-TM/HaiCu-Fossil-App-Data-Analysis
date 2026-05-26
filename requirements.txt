@@ -1,0 +1,7 @@
+jupyter
+pandas
+supabase
+matplotlib
+seaborn
+python-dotenv
+scipy

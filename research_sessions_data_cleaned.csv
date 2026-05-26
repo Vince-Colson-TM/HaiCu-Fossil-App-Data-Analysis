@@ -1,0 +1,56 @@
+age_group,tech_savviness,fossil_expertise,first_interface,task1_interface,task1_time_seconds,task1_q1,task1_q2,task1_q3,task1_q4,task1_q5,task1_q6,task2_interface,task2_time_seconds,task2_interaction_count,task2_q1,task2_q2,task2_q3,task2_q4,task2_q5,task2_q6,preference,preference_reason,first_fossil
+18-24,7,4,form,form,68.1,7,7,7,5,6,7,chat,134,13,7,7,7,4,7,5,form,"Quick. Efficient, answers are pre defined and standardized",B
+35-44,6,3,chat,chat,359.3,6,6,6,5,6,6,form,161.5,3,6,6,5,5,7,7,form,"Ik vind het formulier sneller en duidelijker werken. Maar ik kan mij voorstellen dat soms de gerichte vragen niet goed te beantwoorden zijn met de voorgestelde antwoorden. Een extra optie om dan alsnog over te stappen naar een chat interface kan dan als tweede optie handig zijn.
+Dus starten met formulier en indien nodig overstappen op chat interface.",A
+25-34,7,2,form,form,76.5,4,4,4,4,4,4,chat,91.4,13,4,4,4,4,4,4,chat,Easy to communicate,B
+35-44,5,3,form,form,123.3,7,6,6,6,6,7,chat,114.8,13,7,6,7,6,7,7,chat,Door de natuurlijke manier van communiceren,B
+25-34,4,5,form,form,72.2,6,6,5,7,6,5,chat,80.1,13,7,6,6,6,5,6,chat,Dit lijkt wat meer op de gebruikelijke AI al is het wel wat meer typwerk. ,A
+25-34,5,3,chat,chat,83.5,5,7,6,5,6,7,form,50.8,3,6,6,6,5,6,7,form,Ik vind het makkelijker als ik niet volledig zelf het antwoord hoef te formuleren,B
+55-64,7,5,form,form,74.4,6,5,5,5,6,6,chat,59.1,13,6,5,5,5,6,6,chat,Minder input nodig,A
+25-34,7,3,form,form,85.4,7,7,7,6,7,7,chat,92.8,13,7,7,7,6,7,7,chat,"Het geeft een wat deskundiger en natuurlijker gevoel, hoewel dat verder niet echt ergens op gebaseerd is.",A
+55-64,6,5,form,form,62.3,6,7,6,6,7,7,chat,74.1,13,6,6,6,6,6,5,form,Makkelijker,A
+35-44,4,3,form,form,121.4,6,6,6,6,6,7,chat,82,13,6,6,6,6,6,6,form,Meerkeuze,A
+<18,3,5,chat,chat,187.6,6,7,5,6,5,5,form,122.7,3,7,6,7,6,6,7,form,Makkelijker en sneller ,A
+35-44,5,4,chat,chat,71.4,4,6,5,2,4,4,form,69.4,3,5,6,6,2,4,4,form,"de info die standaard nodig is, vul ik in en daarna chat ik verder.
+
+maar de vragen voelen niet altijd logisch, en zijn ook erg onderhevig aan dingen die verschillend geinterpreteerd kunnen worden... wanneer is iets zwaar of licht enzo ",B
+35-44,7,2,chat,chat,149.9,7,7,7,5,7,7,form,129.5,3,7,6,7,5,7,7,chat,"Voelt makkelijker aan, kan je je eigen omschrijving gebruiken",B
+65+,5,4,chat,chat,166.9,6,7,6,6,6,7,form,121,3,6,6,6,7,6,6,chat,Uit proberen,A
+65+,5,5,form,form,84.9,6,6,6,4,6,7,chat,121,13,6,6,6,6,6,7,chat,"Werkte iets vrijer, voelde minder als een keurslijf.",B
+65+,6,3,chat,chat,192.7,3,3,3,7,5,5,form,131.2,3,5,5,5,5,5,5,chat,Sneller,B
+18-24,5,6,chat,chat,181.2,6,6,5,4,5,5,form,131.5,3,6,6,5,4,6,6,form,"Gezien dat de vragen apart van elkaar zijn (datum, locatie, vorm, etc zijn onafhankelijk van elkaar), vind ik een formulier logischer. Een chat is wel beter om op vorige antwoorden op te bouwen/dieper te gaan. ",A
+<18,3,4,form,form,107.8,6,7,7,6,6,7,chat,129.1,13,7,7,7,7,7,7,chat,Gemakkelijker en de vragen waren simpeler en gemakkelijker te beantwoorden ,A
+<18,6,4,chat,chat,89.2,7,7,7,6,6,6,form,56.6,3,6,6,6,6,6,6,chat,,A
+<18,4,5,chat,chat,198.8,5,3,3,5,6,3,form,147.7,3,5,5,6,6,6,6,form,"Makkelijker, director.",A
+55-64,4,4,form,form,108.5,4,6,6,3,5,6,chat,134.2,13,6,6,7,5,6,7,chat,"De chat komt heel natuurlijk over, net of echt met iemand in gesprek bent. Dat voelt heel vertrouwd.",A
+<18,4,2,form,form,123.7,6,3,6,7,4,6,chat,209.1,13,6,5,4,7,4,6,form,Bij de formulier kreeg je meer voorstellen waar je uut kon kiezen,A
+55-64,7,5,form,form,536.1,1,3,2,1,1,5,chat,117.6,13,3,6,3,1,3,5,chat,voelde natuurlijker,B
+18-24,5,4,chat,chat,279.1,6,6,6,6,7,6,form,142.9,3,6,7,4,6,7,6,form,heb je een duidelijk antwoord op standaard vragen wat een database makkelijker zou maken.,A
+55-64,4,4,chat,chat,197.5,5,6,5,5,6,6,form,190.8,3,5,6,6,6,6,6,form,"Bij chatten moet ik zelf nog extra nadenken over de formulering, en een formulier stuurt mijn denken in de goede richting.",A
+35-44,6,6,chat,chat,88.9,5,5,5,4,5,5,form,57.6,3,5,5,5,5,5,5,chat,Paleotime,B
+25-34,6,5,form,form,129.8,4,5,6,6,5,6,chat,169.8,13,6,7,7,6,7,7,chat,De chat interface voelde gemakkelijker in het gebruik. De vragen die gesteld werden in het formulier vond ik net wat lastiger te beantwoorden; de chatinterface biedt net wat meer ruimte voor context. Daarbij ben ik door gebruik van generatieve AI meer gewend aan dat soort interface voor dit soort toepassingen.,A
+<18,6,4,chat,chat,111.6,7,7,6,5,7,5,form,82.2,3,6,7,7,7,7,7,form,Nee,B
+25-34,5,4,chat,chat,416.6,5,6,5,5,5,6,form,97.6,3,5,6,5,6,6,6,form,Ik vond het fijn dat je meerdere vragen tegelijk te zien krijgt ipv één voor één zoals bij de chat. ,B
+55-64,4,5,chat,chat,122.4,5,5,5,5,6,6,form,118.7,3,6,6,6,5,5,5,form,,B
+35-44,6,7,chat,chat,101.3,6,6,6,6,6,6,form,63.3,3,6,6,6,6,6,6,chat,Dynamischere communicatie ,A
+<18,5,6,chat,chat,123.7,7,6,3,6,6,7,form,98.1,3,6,7,2,6,7,7,form,,A
+25-34,1,2,form,form,64.8,7,5,5,4,5,5,chat,68.7,13,6,5,5,4,5,5,chat,I feel I can ask anything,B
+25-34,3,7,chat,chat,213.6,6,6,6,6,6,6,form,206.5,3,7,7,7,7,7,7,form,Is overzichtelijker,B
+45-54,6,4,form,form,119,7,7,7,7,7,7,chat,50.6,13,7,7,7,7,7,7,chat,"Eenvoudig en snel, lijkt alsof je met iemand live communiceert.",B
+35-44,7,1,form,form,61.5,2,2,4,1,1,2,chat,54.8,13,7,7,7,7,7,7,chat,"Intuïtiever, leuker, vlotter ",A
+45-54,5,3,chat,chat,229.2,5,6,6,6,6,6,form,75.4,3,6,6,6,6,6,6,form,,A
+18-24,6,4,chat,chat,125.4,5,5,5,4,5,5,form,51.9,3,5,6,5,4,5,5,form,Bij chat interface is het onduidelijk hoe lang het gaat duren,A
+35-44,6,3,form,form,41.5,6,5,6,6,6,5,chat,48.7,13,5,5,6,6,6,6,chat,Lijkt op chat glt ,A
+45-54,5,5,form,form,109.1,5,6,6,6,6,6,chat,79.6,13,6,7,7,6,6,6,chat,Wordt natuurlijker door de vragen geleid,A
+25-34,7,6,chat,chat,98.4,5,5,5,3,5,5,form,68.7,3,4,4,4,4,4,4,chat,Voelt natuurlijker,A
+25-34,7,4,chat,chat,135,2,3,1,3,3,3,form,84.3,3,3,3,1,3,3,2,form,,A
+<18,5,4,form,form,124.9,4,6,3,6,6,7,chat,147,13,6,7,6,5,5,7,chat,"Om dat je kan dan meer antwoorden geven
+",B
+55-64,6,1,form,form,109.8,5,5,4,3,5,5,chat,154,13,6,6,6,5,5,6,chat,Ik kon meer dingen invullen,B
+25-34,6,5,form,form,142.9,5,6,6,5,7,6,chat,87.1,13,6,6,6,5,6,7,chat,"De chat interface voelt meer stapsgewijs, dat het herkenningsmodel meer input krijgt - ook als dat in werkelijkheid mogelijk helemaal niet zo is",A
+18-24,6,4,chat,chat,65.4,6,6,6,6,6,6,form,68,3,5,6,5,6,6,5,chat,Voelde prettiger en duidelijker. Met meer mogelijkheden,B
+25-34,6,6,chat,chat,146.1,5,6,5,4,3,5,form,142,3,5,5,5,5,5,5,form,Voelt meer gestructureerd,B
+25-34,6,6,chat,chat,71.3,6,6,6,4,6,4,form,56.3,3,7,7,6,5,7,5,form,Voelt minder kinderachtig aan en doet gebruiker zelf beter nadenken over wat de relevante gegevens zijn.,B
+<18,5,3,chat,chat,141.1,5,7,6,4,5,6,form,117.6,3,7,7,6,5,6,6,form,Minder typen,A
+55-64,6,5,form,form,137.8,4,4,5,2,1,5,chat,95.3,13,4,3,5,2,3,6,form,Zelf formuleren is altijd net wat moeilijker ,B
+<18,4,4,form,form,76.1,6,6,6,6,6,6,chat,75.4,13,6,6,6,6,6,6,chat,Makkelijker te beantwoorden,A
